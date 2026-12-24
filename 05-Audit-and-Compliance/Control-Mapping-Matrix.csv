@@ -1,0 +1,40 @@
+Assessment,Category,Control mapping,Historical or reconstructed conclusion,Evidence status,Repository path
+GRC-102,01-Gap-Assessments,A.5.1,Partially implemented,Corroborated,01-Gap-Assessments/GRC-102-Information-Security-Policy.md
+GRC-103,02-Control-Testing,A.5.18,Not effective,Corroborated,02-Control-Testing/GRC-103-Leaver-Access-Removal.md
+GRC-104,02-Control-Testing,A.8.32,Unable to test (historical provisional),Corroborated,02-Control-Testing/GRC-104-Change-Management.md
+GRC-105,03-Risk-Management,"Clauses 6.1.2, 6.1.3; A.5.18",Critical 16 (4 × 4); Mitigate,Corroborated,03-Risk-Management/GRC-105-Leaver-Access-Risk.md
+GRC-106,03-Risk-Management,"Clauses 6.1.2, 6.1.3; A.8.8","Critical 16 (4 × 4); Reject acceptance, mitigate",Corroborated,03-Risk-Management/GRC-106-Legacy-FTP-Server.md
+GRC-107,04-Third-Party-Risk,A.5.19–A.5.22,Tier 1 Critical; Approve with conditions,Corroborated,04-Third-Party-Risk/GRC-107-Payroll-Integration-Initial-Review.md
+GRC-108,04-Third-Party-Risk,A.5.19–A.5.22; A.5.34,Tier 2 Important; Reject,Corroborated,04-Third-Party-Risk/GRC-108-Marketing-Analytics-Initial-Review.md
+GRC-109,02-Control-Testing,A.8.13,Not effective,Corroborated,02-Control-Testing/GRC-109-Backup-and-Restore.md
+GRC-110,01-Gap-Assessments,A.5.24,Partially implemented,Corroborated,01-Gap-Assessments/GRC-110-Incident-Management-Planning.md
+GRC-111,01-Gap-Assessments,A.8.30; Clause 6.1.3,Not applicable (supported exclusion),Corroborated,01-Gap-Assessments/GRC-111-Outsourced-Development-Applicability.md
+GRC-112,01-Gap-Assessments,A.5.23; Clause 6.1.3,Applicable; Not implemented at initial review,Corroborated,01-Gap-Assessments/GRC-112-Cloud-Services-Applicability.md
+GRC-113,02-Control-Testing,A.5.18,Effective with exceptions,Corroborated,02-Control-Testing/GRC-113-Joiner-Access-Approvals.md
+GRC-114,02-Control-Testing,A.8.1; A.8.24,Not effective,Corroborated,02-Control-Testing/GRC-114-Laptop-Encryption.md
+GRC-115,03-Risk-Management,"Clauses 6.1.2, 6.1.3; A.8.13",Critical 20 (4 × 5); Mitigate,Corroborated,03-Risk-Management/GRC-115-Ransomware-Risk.md
+GRC-116,03-Risk-Management,"Clauses 6.1.2, 6.1.3; A.8.32","Medium 8 (2 × 4), proposed acceptance",Historical conclusion; partial evidence,03-Risk-Management/GRC-116-Unauthorized-Production-Change.md
+GRC-117,04-Third-Party-Risk,A.5.19–A.5.22,Tier 1 Critical; Approve with conditions,Corroborated,04-Third-Party-Risk/GRC-117-Secure-Print-Supplier.md
+GRC-118,04-Third-Party-Risk,A.5.19–A.5.22; A.5.34,Tier 2 Important; Approve (historical),Corroborated,04-Third-Party-Risk/GRC-118-Recruitment-SaaS-Supplier.md
+GRC-119,02-Control-Testing,A.5.18,Not effective,Corroborated,02-Control-Testing/GRC-119-Leaver-Access-Removal-Retest.md
+GRC-120,02-Control-Testing,A.8.5; A.5.19,Effective for tested sample,Corroborated,02-Control-Testing/GRC-120-Guest-MFA-Retest.md
+GRC-121,01-Gap-Assessments,A.5.27,Implemented with observations,Corroborated,01-Gap-Assessments/GRC-121-Learning-From-Incidents.md
+GRC-122,01-Gap-Assessments,A.6.8,Partially implemented (historical),Historical conclusion; partial evidence,01-Gap-Assessments/GRC-122-Security-Event-Reporting.md
+GRC-123,01-Gap-Assessments,A.8.8,Provisional; final assessment unavailable,Partial evidence only,01-Gap-Assessments/GRC-123-Vulnerability-Management.md
+GRC-125,01-Gap-Assessments,A.5.30,Partially implemented,Corroborated,01-Gap-Assessments/GRC-125-ICT-Readiness-Business-Continuity.md
+GRC-127,02-Control-Testing,A.8.10,Not effective (historical),Historical conclusion; partial evidence,02-Control-Testing/GRC-127-Client-Data-Deletion.md
+GRC-128,01-Gap-Assessments,A.5.34,Partially implemented (provisional),Corroborated,01-Gap-Assessments/GRC-128-Privacy-and-Personal-Data.md
+GRC-129,05-Audit-and-Compliance,Clause 9.2,Partially implemented,Corroborated,05-Audit-and-Compliance/GRC-129-Internal-Audit.md
+GRC-130,05-Audit-and-Compliance,Clause 9.3,Not implemented at initial cutoff,Corroborated,05-Audit-and-Compliance/GRC-130-Management-Review-Initial.md
+GRC-131,03-Risk-Management,"Clauses 6.1.2, 6.1.3, 8.3",High 12 (3 × 4); mitigate and conditional financial transfer,Evidence-based reconstruction,03-Risk-Management/GRC-131-Outage-and-Cyber-Insurance.md
+GRC-132,03-Risk-Management,"Clauses 6.1.2, 6.1.3; A.5.19–A.5.22",Critical 20 (4 × 5); Mitigate,Corroborated,03-Risk-Management/GRC-132-Supplier-Compromise-and-Indemnity.md
+GRC-133,01-Gap-Assessments,A.8.9,Partially implemented,Corroborated,01-Gap-Assessments/GRC-133-Configuration-Management-Peer-Review.md
+GRC-134,02-Control-Testing,A.8.15,Effective with exceptions (historical),Corroborated,02-Control-Testing/GRC-134-Logging-Peer-Review.md
+GRC-135,04-Third-Party-Risk,A.5.19–A.5.22,Tier 2 Important; Approve (historical),Corroborated,04-Third-Party-Risk/GRC-135-Marketing-Analytics-Re-Review.md
+GRC-136,04-Third-Party-Risk,A.5.19–A.5.22,Tier 1 Critical; Approve with conditions,Corroborated,04-Third-Party-Risk/GRC-136-Payroll-Integration-Re-Review.md
+GRC-137,05-Audit-and-Compliance,Clause 6.1.3(d),Partially implemented,Corroborated; corrected historical inconsistency,05-Audit-and-Compliance/GRC-137-Statement-of-Applicability.md
+GRC-138,05-Audit-and-Compliance,Clause 9.3,Partially implemented,Corroborated,05-Audit-and-Compliance/GRC-138-Management-Review-Reassessment.md
+GRC-139,02-Control-Testing,A.5.18,Effective for limited retest,Corroborated,02-Control-Testing/GRC-139-Automated-Leaver-Access-Removal-Retest.md
+GRC-124,Unverified,,Not rated,Exact task title and outcome not recovered,
+GRC-126,Unverified,,Not rated,Exact task title and outcome not recovered,
+GRC-140,01-Gap-Assessments,A.5.15,Partially implemented,Already uploaded; excluded,01-Gap-Assessments/GRC-140-Access-Control.md
